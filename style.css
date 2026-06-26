@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+section {
+    border: 1px solid #CCC;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 14px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+input {
+    padding: 8px;
+    margin-right: 6px;
+}
+
